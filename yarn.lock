@@ -7177,10 +7177,10 @@ setprototypeof@1.2.0, setprototypeof@~1.2.0:
   resolved "https://registry.npmjs.org/setprototypeof/-/setprototypeof-1.2.0.tgz#66c9a24a73f9fc28cbe66b09fed3d33dcaf1b424"
   integrity sha512-E5LDX7Wrp85Kil5bhZv46j8jOeboKq5JMmYM3gVGdGH8xFpPWXUMsNrlODCrkoxMEeNi/XZIwuRvY4XNwYMJpw==
 
-shaka-player@^5.1.1:
-  version "5.1.1"
-  resolved "https://registry.npmjs.org/shaka-player/-/shaka-player-5.1.1.tgz#209be160df25e361ea2c530a5f627dc879516c07"
-  integrity sha512-z9Pa44Ana5VOtnQHkzTq5R3uI6hP+eXCLsXHpwT2mWfaz1ofRgRwNlDlX0S4aUycEmN4zl11r4bfhqpVNYLBYQ==
+shaka-player@^5.1.7:
+  version "5.1.7"
+  resolved "https://registry.yarnpkg.com/shaka-player/-/shaka-player-5.1.7.tgz#d4170e8ea479786a3cf86d935f677741af2b8d8a"
+  integrity sha512-NVWsrJlwsefAwLgd5N8e2rOOflZuTqW3YOxsJyW/iv/uaE1Ao7eiF5UZBoYx7ZVP4uWfHLA3RMJa1gFHHkwZVg==
 
 shallow-clone@^3.0.0:
   version "3.0.1"
